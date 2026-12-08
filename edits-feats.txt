@@ -15,3 +15,4 @@ Add my github in the footer
 Add video
 "Machine Love" audio player, hidden ^^
 Jamie Paige custom button in explore tab
+Top button in more

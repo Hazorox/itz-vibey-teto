@@ -14,7 +14,19 @@
   bottom: 1rem;
 
 }
-
+#back-top{
+  text-decoration: none;
+  padding:16px;
+  border-radius: 48px;
+  border-width: 4px;
+  border:solid;
+  border-color: black;
+  cursor: pointer;
+  font-size:2rem;
+  background-color: #A4FEF2;
+  display:flex;
+  justify-self: center;
+}
 
 :root {
   --wine: #4a1024;
