@@ -16,7 +16,18 @@
   </head>
   <body>
     <header class="nav">
-      <a class="brand" href="index.html">Teto Fan Site</a>
+      <span
+        style="cursor: pointer"
+        onclick="
+          var audio = new Audio('assets/machineLove.mp3');
+          audio.play();
+        "
+        class="brand"
+        href="#"
+        >Your Companion, Undeterred</span
+      >
+      <!-- Machine Love song refrence-->
+
       <nav aria-label="Main">
         <ul>
           <li><a class="link" href="index.html">Home</a></li>
@@ -159,13 +170,12 @@
             </div>
           </a>
         </div>
-        <p class="note">
-          Want a card to play a specific video right here? Swap the link for a
-          YouTube embed or a local file.
-        </p>
       </section>
     </main>
 
+    <div class="jamie-div" onclick="window.location='https://www.youtube.com/channel/UCDsaRDKTCsGBJMUKx-KtukA'"">
+      <img src="assets/jamiePaige.jpg" class="jamie-pic" />
+    </div>
     <footer class="foot">
       <p>Unofficial fan site. All songs and videos belong to their creators.</p>
     </footer>

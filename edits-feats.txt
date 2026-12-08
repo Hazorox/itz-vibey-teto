@@ -1,0 +1,17 @@
+Change web title
+Change teto landing picture
+Lower the amount of rotation in degrees in main teto full png
+Change Favicon
+Change white font in the "Teto in three things"
+Add miku and kessoku pics
+Change Background
+Change font
+
+
+
+
+Features
+Add my github in the footer
+Add video
+"Machine Love" audio player, hidden ^^
+Jamie Paige custom button in explore tab

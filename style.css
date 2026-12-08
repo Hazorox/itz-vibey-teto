@@ -1,3 +1,21 @@
+@import url('https://fonts.googleapis.com/css2?family=Chewy&display=swap');
+
+.jamie-pic{
+  border-radius: 50%;
+}
+.jamie-div{
+  width: fit-content;
+  cursor: pointer;
+  position: sticky;
+  display: flex;
+  justify-self: end;
+  justify-content: end;
+  padding-right: 12px;
+  bottom: 1rem;
+
+}
+
+
 :root {
   --wine: #4a1024;
   --red: #d93a55;
@@ -22,6 +40,13 @@ body {
   font-size: 1.05rem;
   line-height: 1.65;
 }
+
+body{
+  background-image:url("assets/bg.png");
+  background-size: cover;
+  font-family:"Chewy"
+}
+
 img, video, svg { max-width: 100%; display: block; }
 a { color: var(--red-deep); }
 :focus-visible { outline: 3px solid var(--wine); outline-offset: 3px; }
